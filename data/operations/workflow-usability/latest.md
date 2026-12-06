@@ -1,23 +1,23 @@
 # FIE automatic workflow usability — rolling 14 days
 
-Generated: `2026-12-05T18:00:49.395153+00:00`
+Generated: `2026-12-06T17:55:21.980047+00:00`
 
-Runs: **277**; usable: **98**; investigate: **19**; known gaps: **37**.
+Runs: **277**; usable: **95**; investigate: **22**; known gaps: **37**.
 
 | State | Runs | Meaning |
 |---|---:|---|
-| USABLE | 98 | The invocation produced or verified a current, contract-valid result for its purpose. |
+| USABLE | 95 | The invocation produced or verified a current, contract-valid result for its purpose. |
 | NO_OP | 123 | Nothing was due, the immutable result already existed, or policy correctly skipped the invocation. |
 | PARTIAL | 37 | Some intended evidence is usable, but declared source or portfolio coverage is incomplete. |
 | BLOCKED | 0 | The workflow completed technically but did not prove a usable result for its intended purpose. |
 | MISSED | 3 | A time-bound evidence opportunity passed without a valid prospective capture. |
-| INFRASTRUCTURE | 16 | The workflow did not complete successfully because of a technical, runner, validation, or delivery failure. |
+| INFRASTRUCTURE | 19 | The workflow did not complete successfully because of a technical, runner, validation, or delivery failure. |
 
 ## Workflows
 
 | Workflow | Runs | Usable | No-op | Partial | Blocked | Missed | Infrastructure | Investigate |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Refresh FIE Current Season | 29 | 20 | 0 | 0 | 0 | 0 | 9 | 9 |
+| Refresh FIE Current Season | 29 | 17 | 0 | 0 | 0 | 0 | 12 | 12 |
 | Build FIE Window 1C Weekly Actions | 29 | 0 | 25 | 4 | 0 | 0 | 0 | 0 |
 | Build FIE Window 1D Optimal Waiver | 29 | 0 | 25 | 4 | 0 | 0 | 0 | 0 |
 | Build FIE Window 2A Trench Evidence | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -40,6 +40,9 @@ Expected no-ops are excluded from this table.
 
 | Time | Workflow | State | Reason | Run |
 |---|---|---|---|---|
+| 2026-12-06T14:25:21Z | Refresh FIE Current Season | INFRASTRUCTURE | JOB_FAILURE | [#47660742946](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/47660742946) |
+| 2026-12-06T03:59:10Z | Refresh FIE Current Season | INFRASTRUCTURE | JOB_FAILURE | [#47605932408](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/47605932408) |
+| 2026-12-05T23:15:07Z | Refresh FIE Current Season | INFRASTRUCTURE | JOB_FAILURE | [#47581397296](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/47581397296) |
 | 2026-12-05T16:26:19Z | Capture FIE Waiver Evidence | INFRASTRUCTURE | JOB_CANCELLED | [#47542024344](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/47542024344) |
 | 2026-12-05T14:22:00Z | Refresh FIE Current Season | INFRASTRUCTURE | JOB_FAILURE | [#47530116735](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/47530116735) |
 | 2026-12-05T04:22:07Z | Refresh FIE Current Season | INFRASTRUCTURE | JOB_FAILURE | [#47478271889](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/47478271889) |
@@ -75,6 +78,18 @@ PARTIAL by design: every reason is declared in `known_gap_reasons` in the monito
 
 | Time | Workflow | Reason | Run |
 |---|---|---|---|
+| 2026-12-06T15:25:20Z | Build FIE Window 1D Optimal Waiver | PIPELINE_UPSTREAM_NOT_DUE | [#47666815193](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/47666815193) |
+| 2026-12-06T15:21:50Z | Build FIE Window 1C Weekly Actions | CALENDAR_POLICY_SKIPPED_PRODUCER | [#47666453962](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/47666453962) |
+| 2026-12-06T11:52:57Z | Capture FIE PR2 Weekly Lineup Evidence | OUTSIDE_CHECKPOINT_WINDOW | [#47646162551](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/47646162551) |
+| 2026-12-06T11:29:59Z | Capture FIE M10 Prospective Research Evidence | NO_REPOSITORY_CHANGE | [#47644115641](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/47644115641) |
+| 2026-12-06T04:59:59Z | Build FIE Window 1D Optimal Waiver | PIPELINE_UPSTREAM_NOT_DUE | [#47610874814](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/47610874814) |
+| 2026-12-06T04:56:28Z | Build FIE Window 1C Weekly Actions | CALENDAR_POLICY_SKIPPED_PRODUCER | [#47610624078](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/47610624078) |
+| 2026-12-06T02:20:23Z | Capture FIE PR2 Weekly Lineup Evidence | OUTSIDE_CHECKPOINT_WINDOW | [#47597702536](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/47597702536) |
+| 2026-12-06T02:07:23Z | Capture FIE M10 Prospective Research Evidence | NO_REPOSITORY_CHANGE | [#47596564173](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/47596564173) |
+| 2026-12-06T00:15:07Z | Build FIE Window 1D Optimal Waiver | PIPELINE_UPSTREAM_NOT_DUE | [#47586743608](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/47586743608) |
+| 2026-12-06T00:12:10Z | Build FIE Window 1C Weekly Actions | CALENDAR_POLICY_SKIPPED_PRODUCER | [#47586485173](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/47586485173) |
+| 2026-12-05T20:29:04Z | Capture FIE PR2 Weekly Lineup Evidence | OUTSIDE_CHECKPOINT_WINDOW | [#47565658376](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/47565658376) |
+| 2026-12-05T19:59:32Z | Capture FIE M10 Prospective Research Evidence | NO_REPOSITORY_CHANGE | [#47562727271](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/47562727271) |
 | 2026-12-05T15:09:08Z | Build FIE Window 1D Optimal Waiver | PIPELINE_UPSTREAM_NOT_DUE | [#47534517900](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/47534517900) |
 | 2026-12-05T15:05:38Z | Build FIE Window 1C Weekly Actions | CALENDAR_POLICY_SKIPPED_PRODUCER | [#47534185934](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/47534185934) |
 | 2026-12-05T11:56:29Z | Capture FIE PR2 Weekly Lineup Evidence | OUTSIDE_CHECKPOINT_WINDOW | [#47517013843](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/47517013843) |
@@ -186,17 +201,5 @@ PARTIAL by design: every reason is declared in `known_gap_reasons` in the monito
 | 2026-11-22T20:32:57Z | Capture FIE PR2 Weekly Lineup Evidence | OUTSIDE_CHECKPOINT_WINDOW | [#45067050665](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/45067050665) |
 | 2026-11-22T19:38:45Z | Capture FIE PR2 Weekly Lineup Evidence | OUTSIDE_CHECKPOINT_WINDOW | [#45061928851](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/45061928851) |
 | 2026-11-22T19:10:45Z | Capture FIE M10 Prospective Research Evidence | NO_REPOSITORY_CHANGE | [#45059269325](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/45059269325) |
-| 2026-11-22T14:14:03Z | Build FIE Window 1D Optimal Waiver | PIPELINE_UPSTREAM_NOT_DUE | [#45031700449](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/45031700449) |
-| 2026-11-22T14:08:47Z | Build FIE Window 1C Weekly Actions | PIPELINE_OUTSIDE_TUESDAY_WEDNESDAY | [#45031208170](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/45031208170) |
-| 2026-11-22T11:23:28Z | Capture FIE PR2 Weekly Lineup Evidence | OUTSIDE_CHECKPOINT_WINDOW | [#45017088405](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/45017088405) |
-| 2026-11-22T10:49:42Z | Capture FIE M10 Prospective Research Evidence | NO_REPOSITORY_CHANGE | [#45014307599](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/45014307599) |
-| 2026-11-22T04:39:21Z | Build FIE Window 1D Optimal Waiver | PIPELINE_UPSTREAM_NOT_DUE | [#44986003150](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/44986003150) |
-| 2026-11-22T04:34:13Z | Build FIE Window 1C Weekly Actions | PIPELINE_OUTSIDE_TUESDAY_WEDNESDAY | [#44985633463](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/44985633463) |
-| 2026-11-22T01:18:09Z | Capture FIE PR2 Weekly Lineup Evidence | OUTSIDE_CHECKPOINT_WINDOW | [#44970805843](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/44970805843) |
-| 2026-11-22T01:00:14Z | Capture FIE M10 Prospective Research Evidence | NO_REPOSITORY_CHANGE | [#44969344596](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/44969344596) |
-| 2026-11-21T23:04:31Z | Build FIE Window 1D Optimal Waiver | PIPELINE_UPSTREAM_NOT_DUE | [#44959959156](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/44959959156) |
-| 2026-11-21T22:57:31Z | Build FIE Window 1C Weekly Actions | PIPELINE_OUTSIDE_TUESDAY_WEDNESDAY | [#44959369476](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/44959369476) |
-| 2026-11-21T19:14:47Z | Capture FIE PR2 Weekly Lineup Evidence | OUTSIDE_CHECKPOINT_WINDOW | [#44939887562](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/44939887562) |
-| 2026-11-21T18:48:32Z | Capture FIE M10 Prospective Research Evidence | NO_REPOSITORY_CHANGE | [#44937526349](https://github.com/constantinrube-hub/Fantasy-Intelligence/actions/runs/44937526349) |
 
 A successful GitHub conclusion is not counted as usable unless the producer emitted a valid usability summary. Legacy successes without that proof are BLOCKED, not silently promoted.
