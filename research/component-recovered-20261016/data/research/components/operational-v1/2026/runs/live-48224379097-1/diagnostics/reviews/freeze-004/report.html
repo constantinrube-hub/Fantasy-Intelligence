@@ -1,0 +1,3230 @@
+<!doctype html><meta charset="utf-8"><title>Component error diagnostics</title><style>body{font:15px/1.5 system-ui;margin:30px;max-width:1200px}pre{white-space:pre-wrap}td,th{padding:8px;border-bottom:1px solid #ddd;vertical-align:top}table{border-collapse:collapse}</style><h1>Component error diagnostics</h1><p>Postgame diagnostic only. These values never modify an issued forecast.</p><pre>{
+  &quot;status&quot;: &quot;OBSERVED_DIAGNOSTICS&quot;,
+  &quot;matched_values&quot;: 1563093,
+  &quot;missing_values&quot;: 1959776,
+  &quot;decomposition_statuses&quot;: {
+    &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;: 304058,
+    &quot;DECOMPOSED&quot;: 45178,
+    &quot;MISSING_FACTOR_VALUES&quot;: 283
+  },
+  &quot;group_rows&quot;: 138951,
+  &quot;probability_groups&quot;: 824,
+  &quot;league_impact_rows&quot;: 4399297,
+  &quot;freeze_path&quot;: &quot;data/research/components/operational-v1/2026/runs/live-43262919969-1/forecast-freeze&quot;,
+  &quot;freeze_sha256&quot;: &quot;46dbc58bc3f3be71cd5a544fbd700fc426a1724083e29b60ffd31f8b184cccb0&quot;,
+  &quot;actual_sources&quot;: [
+    {
+      &quot;path&quot;: &quot;data/research/components/operational-v1/2026/runs/live-44324816378-1/actual-week10&quot;,
+      &quot;sha256&quot;: &quot;64b1d3c9e7a3b4e7d746981bb7c03ff24cac93945eec86f613fda4fea2016b3a&quot;
+    },
+    {
+      &quot;path&quot;: &quot;data/research/components/operational-v1/2026/runs/live-45554977438-1/actual-week11&quot;,
+      &quot;sha256&quot;: &quot;6ef1befc0acbd4b1b9b990a49b03970c5645638dda011ac3d25ba5e97c690df3&quot;
+    },
+    {
+      &quot;path&quot;: &quot;data/research/components/operational-v1/2026/runs/live-46912641591-1/actual-week12&quot;,
+      &quot;sha256&quot;: &quot;b50fb4b18d6d8aee1105171979c2210680112cc201319b297a33afbbaa5b7c01&quot;
+    }
+  ],
+  &quot;error_sign&quot;: &quot;FORECAST_MINUS_ACTUAL&quot;
+}</pre><p>Preview: up to 100 rows. Complete rows are in the companion compressed tables.</p><table><tr><th>Record</th></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B0_ROLLING_COMPONENTS_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0039398&quot;,
+  &quot;name&quot;: &quot;Joe Milton&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;PHI&quot;,
+  &quot;actual_team&quot;: &quot;PHI&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 37,
+  &quot;rank_band&quot;: &quot;25+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 56.4423828125,
+  &quot;actual&quot;: 331.0,
+  &quot;error&quot;: -274.5576171875,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -150.6665520490047,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: -38.25724607967829,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -85.63381905881701
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    11.3603515625,
+    0.538468150949884,
+    9.226851851851851
+  ],
+  &quot;actual_factors&quot;: [
+    31.0,
+    0.6774193548387096,
+    15.761904761904763
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B0_ROLLING_COMPONENTS_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0041562&quot;,
+  &quot;name&quot;: &quot;Fernando Mendoza&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;LV&quot;,
+  &quot;actual_team&quot;: &quot;LV&quot;,
+  &quot;week&quot;: 11,
+  &quot;lead_week&quot;: 2,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 36,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 267.0,
+  &quot;error&quot;: -267.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -37.0,
+  &quot;team_budget_scope&quot;: &quot;COMPLETE_OBSERVED_ACTOR_SUM&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B1_SHRUNK_VOLUME_RATE_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0041562&quot;,
+  &quot;name&quot;: &quot;Fernando Mendoza&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;LV&quot;,
+  &quot;actual_team&quot;: &quot;LV&quot;,
+  &quot;week&quot;: 11,
+  &quot;lead_week&quot;: 2,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 51,
+  &quot;rank_band&quot;: &quot;25+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 10.828125,
+  &quot;actual&quot;: 267.0,
+  &quot;error&quot;: -256.171875,
+  &quot;contributions&quot;: {
+    &quot;team_opportunities&quot;: -179.35752684452106,
+    &quot;player_share&quot;: -69.04522952472874,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: 26.720632340861656,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -34.48975097161187
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;team_opportunities&quot;,
+    &quot;player_share&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    3.2021484375,
+    0.5138761817627325,
+    0.6053412462908012,
+    10.870588235294118
+  ],
+  &quot;actual_factors&quot;: [
+    37.0,
+    1.0,
+    0.4864864864864865,
+    14.833333333333334
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;COMPLETE_OBSERVED_ACTOR_SUM&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B1_SHRUNK_VOLUME_RATE_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0039398&quot;,
+  &quot;name&quot;: &quot;Joe Milton&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;PHI&quot;,
+  &quot;actual_team&quot;: &quot;PHI&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 34,
+  &quot;rank_band&quot;: &quot;25+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 86.6787109375,
+  &quot;actual&quot;: 331.0,
+  &quot;error&quot;: -244.3212890625,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -128.1048999199702,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: -36.41325717845356,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -79.80313196407626
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    15.1611328125,
+    0.5589049919484702,
+    10.229226691252737
+  ],
+  &quot;actual_factors&quot;: [
+    31.0,
+    0.6774193548387096,
+    15.761904761904763
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;SLEEPER_EXPLICIT_FIELDS&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0039851&quot;,
+  &quot;name&quot;: &quot;Drake Maye&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;NE&quot;,
+  &quot;actual_team&quot;: &quot;NE&quot;,
+  &quot;week&quot;: 10,
+  &quot;lead_week&quot;: 1,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 2,
+  &quot;rank_band&quot;: &quot;1-12&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 284.8,
+  &quot;actual&quot;: 48.0,
+  &quot;error&quot;: 236.8,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: 304.9297691736038,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: -15.536782444154413,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -52.59298672944938
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    34.07,
+    0.6897563839154681,
+    12.119148936170212
+  ],
+  &quot;actual_factors&quot;: [
+    4.0,
+    0.75,
+    16.0
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_2&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0041561&quot;,
+  &quot;name&quot;: &quot;Carson Beck&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;ARI&quot;,
+  &quot;actual_team&quot;: &quot;ARI&quot;,
+  &quot;week&quot;: 11,
+  &quot;lead_week&quot;: 2,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 13,
+  &quot;rank_band&quot;: &quot;13-24&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 233.818359375,
+  &quot;actual&quot;: 0.0,
+  &quot;error&quot;: 233.818359375,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: 35.0185546875,
+  &quot;team_budget_scope&quot;: &quot;COMPLETE_OBSERVED_ACTOR_SUM&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0041561&quot;,
+  &quot;name&quot;: &quot;Carson Beck&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;ARI&quot;,
+  &quot;actual_team&quot;: &quot;ARI&quot;,
+  &quot;week&quot;: 11,
+  &quot;lead_week&quot;: 2,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 13,
+  &quot;rank_band&quot;: &quot;13-24&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 233.818359375,
+  &quot;actual&quot;: 0.0,
+  &quot;error&quot;: 233.818359375,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: 35.0185546875,
+  &quot;team_budget_scope&quot;: &quot;COMPLETE_OBSERVED_ACTOR_SUM&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_4&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0041561&quot;,
+  &quot;name&quot;: &quot;Carson Beck&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;ARI&quot;,
+  &quot;actual_team&quot;: &quot;ARI&quot;,
+  &quot;week&quot;: 11,
+  &quot;lead_week&quot;: 2,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 15,
+  &quot;rank_band&quot;: &quot;13-24&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 233.421875,
+  &quot;actual&quot;: 0.0,
+  &quot;error&quot;: 233.421875,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: 35.0185546875,
+  &quot;team_budget_scope&quot;: &quot;COMPLETE_OBSERVED_ACTOR_SUM&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_3&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0041561&quot;,
+  &quot;name&quot;: &quot;Carson Beck&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;ARI&quot;,
+  &quot;actual_team&quot;: &quot;ARI&quot;,
+  &quot;week&quot;: 11,
+  &quot;lead_week&quot;: 2,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 16,
+  &quot;rank_band&quot;: &quot;13-24&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 232.0146484375,
+  &quot;actual&quot;: 0.0,
+  &quot;error&quot;: 232.0146484375,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: 35.0185546875,
+  &quot;team_budget_scope&quot;: &quot;COMPLETE_OBSERVED_ACTOR_SUM&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B0_ROLLING_COMPONENTS_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0036972&quot;,
+  &quot;name&quot;: &quot;Mac Jones&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;SF&quot;,
+  &quot;actual_team&quot;: &quot;SF&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 48,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 225.0,
+  &quot;error&quot;: -225.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -35.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_4&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0036972&quot;,
+  &quot;name&quot;: &quot;Mac Jones&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;SF&quot;,
+  &quot;actual_team&quot;: &quot;SF&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 33,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 225.0,
+  &quot;error&quot;: -225.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -35.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_3&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0036972&quot;,
+  &quot;name&quot;: &quot;Mac Jones&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;SF&quot;,
+  &quot;actual_team&quot;: &quot;SF&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 33,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 225.0,
+  &quot;error&quot;: -225.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -35.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_2&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0036972&quot;,
+  &quot;name&quot;: &quot;Mac Jones&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;SF&quot;,
+  &quot;actual_team&quot;: &quot;SF&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 33,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 225.0,
+  &quot;error&quot;: -225.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -35.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0036972&quot;,
+  &quot;name&quot;: &quot;Mac Jones&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;SF&quot;,
+  &quot;actual_team&quot;: &quot;SF&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 33,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 225.0,
+  &quot;error&quot;: -225.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -35.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_0&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0036972&quot;,
+  &quot;name&quot;: &quot;Mac Jones&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;SF&quot;,
+  &quot;actual_team&quot;: &quot;SF&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 33,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 225.0,
+  &quot;error&quot;: -225.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -35.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_0&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0041561&quot;,
+  &quot;name&quot;: &quot;Carson Beck&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;ARI&quot;,
+  &quot;actual_team&quot;: &quot;ARI&quot;,
+  &quot;week&quot;: 11,
+  &quot;lead_week&quot;: 2,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 15,
+  &quot;rank_band&quot;: &quot;13-24&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 223.7158203125,
+  &quot;actual&quot;: 0.0,
+  &quot;error&quot;: 223.7158203125,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: 35.0185546875,
+  &quot;team_budget_scope&quot;: &quot;COMPLETE_OBSERVED_ACTOR_SUM&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B0_ROLLING_COMPONENTS_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0034855&quot;,
+  &quot;name&quot;: &quot;Baker Mayfield&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;TB&quot;,
+  &quot;actual_team&quot;: &quot;TB&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 30,
+  &quot;rank_band&quot;: &quot;25+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 102.134765625,
+  &quot;actual&quot;: 323.0,
+  &quot;error&quot;: -220.865234375,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -212.0989752862833,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: -47.13588345892966,
+    &quot;implied_passing_yards_per_passing_completions&quot;: 38.36962437021297
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    15.2685546875,
+    0.5373201151263192,
+    12.449232234257826
+  ],
+  &quot;actual_factors&quot;: [
+    46.0,
+    0.6739130434782609,
+    10.419354838709678
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B0_ROLLING_COMPONENTS_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0040014&quot;,
+  &quot;name&quot;: &quot;Kyle McCord&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;MIA&quot;,
+  &quot;actual_team&quot;: &quot;MIA&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 48,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 218.0,
+  &quot;error&quot;: -218.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -40.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;SLEEPER_EXPLICIT_FIELDS&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0040668&quot;,
+  &quot;name&quot;: &quot;Shedeur Sanders&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;CLE&quot;,
+  &quot;actual_team&quot;: &quot;CLE&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 25,
+  &quot;rank_band&quot;: &quot;25+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 217.9,
+  &quot;actual&quot;: 0.0,
+  &quot;error&quot;: 217.9,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: 29.97,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;SLEEPER_EXPLICIT_FIELDS&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0035289&quot;,
+  &quot;name&quot;: &quot;Gardner Minshew II&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;ARI&quot;,
+  &quot;actual_team&quot;: &quot;ARI&quot;,
+  &quot;week&quot;: 11,
+  &quot;lead_week&quot;: 2,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 21,
+  &quot;rank_band&quot;: &quot;13-24&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 217.89,
+  &quot;actual&quot;: 0.0,
+  &quot;error&quot;: 217.89,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: 33.49,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_4&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0039851&quot;,
+  &quot;name&quot;: &quot;Drake Maye&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;NE&quot;,
+  &quot;actual_team&quot;: &quot;NE&quot;,
+  &quot;week&quot;: 10,
+  &quot;lead_week&quot;: 1,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 2,
+  &quot;rank_band&quot;: &quot;1-12&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 263.787109375,
+  &quot;actual&quot;: 48.0,
+  &quot;error&quot;: 215.787109375,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: 294.66343447563895,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: -20.189313598488766,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -58.68701150215016
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    34.009765625,
+    0.6695859415379314,
+    11.583601355118144
+  ],
+  &quot;actual_factors&quot;: [
+    4.0,
+    0.75,
+    16.0
+  ],
+  &quot;reconciliation_error&quot;: 2.842170943040401e-14,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_3&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0039851&quot;,
+  &quot;name&quot;: &quot;Drake Maye&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;NE&quot;,
+  &quot;actual_team&quot;: &quot;NE&quot;,
+  &quot;week&quot;: 10,
+  &quot;lead_week&quot;: 1,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 2,
+  &quot;rank_band&quot;: &quot;1-12&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 263.759765625,
+  &quot;actual&quot;: 48.0,
+  &quot;error&quot;: 215.759765625,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: 294.66752047149174,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: -19.896279758966436,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -59.01147508752529
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    34.009765625,
+    0.670677080342273,
+    11.563556963651154
+  ],
+  &quot;actual_factors&quot;: [
+    4.0,
+    0.75,
+    16.0
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B0_ROLLING_COMPONENTS_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0039851&quot;,
+  &quot;name&quot;: &quot;Drake Maye&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;NE&quot;,
+  &quot;actual_team&quot;: &quot;NE&quot;,
+  &quot;week&quot;: 10,
+  &quot;lead_week&quot;: 1,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 6,
+  &quot;rank_band&quot;: &quot;1-12&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 261.3798828125,
+  &quot;actual&quot;: 48.0,
+  &quot;error&quot;: 213.3798828125,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: 271.50040945649323,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: -26.81389942742841,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -31.306627216564795
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    30.5341796875,
+    0.6416349505868807,
+    13.34129199481607
+  ],
+  &quot;actual_factors&quot;: [
+    4.0,
+    0.75,
+    16.0
+  ],
+  &quot;reconciliation_error&quot;: 2.842170943040401e-14,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_2&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0039851&quot;,
+  &quot;name&quot;: &quot;Drake Maye&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;NE&quot;,
+  &quot;actual_team&quot;: &quot;NE&quot;,
+  &quot;week&quot;: 10,
+  &quot;lead_week&quot;: 1,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 1,
+  &quot;rank_band&quot;: &quot;1-12&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 259.6318359375,
+  &quot;actual&quot;: 48.0,
+  &quot;error&quot;: 211.6318359375,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: 292.5658459047774,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: -23.449188927936262,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -57.48482103934112
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    34.009765625,
+    0.6567794176764487,
+    11.6234424867748
+  ],
+  &quot;actual_factors&quot;: [
+    4.0,
+    0.75,
+    16.0
+  ],
+  &quot;reconciliation_error&quot;: 2.842170943040401e-14,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0039851&quot;,
+  &quot;name&quot;: &quot;Drake Maye&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;NE&quot;,
+  &quot;actual_team&quot;: &quot;NE&quot;,
+  &quot;week&quot;: 10,
+  &quot;lead_week&quot;: 1,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 1,
+  &quot;rank_band&quot;: &quot;1-12&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 259.6318359375,
+  &quot;actual&quot;: 48.0,
+  &quot;error&quot;: 211.6318359375,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: 292.5658459047774,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: -23.449188927936262,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -57.48482103934112
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    34.009765625,
+    0.6567794176764487,
+    11.6234424867748
+  ],
+  &quot;actual_factors&quot;: [
+    4.0,
+    0.75,
+    16.0
+  ],
+  &quot;reconciliation_error&quot;: 2.842170943040401e-14,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B0_ROLLING_COMPONENTS_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0039792&quot;,
+  &quot;name&quot;: &quot;Devontez Walker&quot;,
+  &quot;position&quot;: &quot;WR&quot;,
+  &quot;team&quot;: &quot;BAL&quot;,
+  &quot;actual_team&quot;: &quot;BAL&quot;,
+  &quot;week&quot;: 11,
+  &quot;lead_week&quot;: 2,
+  &quot;component&quot;: &quot;kick_return_yards&quot;,
+  &quot;pregame_component_rank&quot;: 39,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 211.0,
+  &quot;error&quot;: -211.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -7.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_4&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0034869&quot;,
+  &quot;name&quot;: &quot;Sam Darnold&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;SEA&quot;,
+  &quot;actual_team&quot;: &quot;SEA&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 33,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 211.0,
+  &quot;error&quot;: -211.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -27.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_3&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0034869&quot;,
+  &quot;name&quot;: &quot;Sam Darnold&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;SEA&quot;,
+  &quot;actual_team&quot;: &quot;SEA&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 33,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 211.0,
+  &quot;error&quot;: -211.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -27.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_2&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0034869&quot;,
+  &quot;name&quot;: &quot;Sam Darnold&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;SEA&quot;,
+  &quot;actual_team&quot;: &quot;SEA&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 33,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 211.0,
+  &quot;error&quot;: -211.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -27.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0034869&quot;,
+  &quot;name&quot;: &quot;Sam Darnold&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;SEA&quot;,
+  &quot;actual_team&quot;: &quot;SEA&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 33,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 211.0,
+  &quot;error&quot;: -211.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -27.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_0&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0034869&quot;,
+  &quot;name&quot;: &quot;Sam Darnold&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;SEA&quot;,
+  &quot;actual_team&quot;: &quot;SEA&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 33,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 211.0,
+  &quot;error&quot;: -211.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -27.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B1_SHRUNK_VOLUME_RATE_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0039851&quot;,
+  &quot;name&quot;: &quot;Drake Maye&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;NE&quot;,
+  &quot;actual_team&quot;: &quot;NE&quot;,
+  &quot;week&quot;: 10,
+  &quot;lead_week&quot;: 1,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 4,
+  &quot;rank_band&quot;: &quot;1-12&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 258.0654296875,
+  &quot;actual&quot;: 48.0,
+  &quot;error&quot;: 210.0654296875,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: 271.5362147344122,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: -24.165246134933966,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -37.305538911978246
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    30.775390625,
+    0.6510122485244653,
+    12.88062975238838
+  ],
+  &quot;actual_factors&quot;: [
+    4.0,
+    0.75,
+    16.0
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B1_SHRUNK_VOLUME_RATE_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0036972&quot;,
+  &quot;name&quot;: &quot;Mac Jones&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;SF&quot;,
+  &quot;actual_team&quot;: &quot;SF&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 49,
+  &quot;rank_band&quot;: &quot;25+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 15.9619140625,
+  &quot;actual&quot;: 225.0,
+  &quot;error&quot;: -209.0380859375,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -207.24362856813823,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: 21.847130120251336,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -23.641587489613087
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    2.546875,
+    0.6138803680981595,
+    10.209244222361024
+  ],
+  &quot;actual_factors&quot;: [
+    35.0,
+    0.5142857142857142,
+    12.5
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B0_ROLLING_COMPONENTS_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0040014&quot;,
+  &quot;name&quot;: &quot;Kyle McCord&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;MIA&quot;,
+  &quot;actual_team&quot;: &quot;MIA&quot;,
+  &quot;week&quot;: 10,
+  &quot;lead_week&quot;: 1,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 41,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 209.0,
+  &quot;error&quot;: -209.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -32.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B1_SHRUNK_VOLUME_RATE_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0040014&quot;,
+  &quot;name&quot;: &quot;Kyle McCord&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;MIA&quot;,
+  &quot;actual_team&quot;: &quot;MIA&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 64,
+  &quot;rank_band&quot;: &quot;25+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 10.419921875,
+  &quot;actual&quot;: 218.0,
+  &quot;error&quot;: -207.580078125,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -236.89384291627127,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: -9.415137226664031,
+    &quot;implied_passing_yards_per_passing_completions&quot;: 38.72890201793531
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    1.5283203125,
+    0.6249201277955272,
+    10.91002044989775
+  ],
+  &quot;actual_factors&quot;: [
+    40.0,
+    0.675,
+    8.074074074074074
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B1_SHRUNK_VOLUME_RATE_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0039792&quot;,
+  &quot;name&quot;: &quot;Devontez Walker&quot;,
+  &quot;position&quot;: &quot;WR&quot;,
+  &quot;team&quot;: &quot;BAL&quot;,
+  &quot;actual_team&quot;: &quot;BAL&quot;,
+  &quot;week&quot;: 11,
+  &quot;lead_week&quot;: 2,
+  &quot;component&quot;: &quot;kick_return_yards&quot;,
+  &quot;pregame_component_rank&quot;: 126,
+  &quot;rank_band&quot;: &quot;49+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 4.4345703125,
+  &quot;actual&quot;: 211.0,
+  &quot;error&quot;: -206.5654296875,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -184.1362583705357,
+    &quot;implied_kick_return_yards_per_kick_returns&quot;: -22.429171316964293
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_kick_return_yards_per_kick_returns&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    0.185546875,
+    23.9
+  ],
+  &quot;actual_factors&quot;: [
+    7.0,
+    30.142857142857142
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_4&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0039792&quot;,
+  &quot;name&quot;: &quot;Devontez Walker&quot;,
+  &quot;position&quot;: &quot;WR&quot;,
+  &quot;team&quot;: &quot;BAL&quot;,
+  &quot;actual_team&quot;: &quot;BAL&quot;,
+  &quot;week&quot;: 11,
+  &quot;lead_week&quot;: 2,
+  &quot;component&quot;: &quot;kick_return_yards&quot;,
+  &quot;pregame_component_rank&quot;: 64,
+  &quot;rank_band&quot;: &quot;49+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 4.5361328125,
+  &quot;actual&quot;: 211.0,
+  &quot;error&quot;: -206.4638671875,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -183.73368103250917,
+    &quot;implied_kick_return_yards_per_kick_returns&quot;: -22.73018615499084
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_kick_return_yards_per_kick_returns&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    0.1904296875,
+    23.82051282051282
+  ],
+  &quot;actual_factors&quot;: [
+    7.0,
+    30.142857142857142
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_3&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0039792&quot;,
+  &quot;name&quot;: &quot;Devontez Walker&quot;,
+  &quot;position&quot;: &quot;WR&quot;,
+  &quot;team&quot;: &quot;BAL&quot;,
+  &quot;actual_team&quot;: &quot;BAL&quot;,
+  &quot;week&quot;: 11,
+  &quot;lead_week&quot;: 2,
+  &quot;component&quot;: &quot;kick_return_yards&quot;,
+  &quot;pregame_component_rank&quot;: 62,
+  &quot;rank_band&quot;: &quot;49+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 4.5556640625,
+  &quot;actual&quot;: 211.0,
+  &quot;error&quot;: -206.4443359375,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -182.34098646132446,
+    &quot;implied_kick_return_yards_per_kick_returns&quot;: -24.10334947617552
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_kick_return_yards_per_kick_returns&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    0.1943359375,
+    23.44221105527638
+  ],
+  &quot;actual_factors&quot;: [
+    7.0,
+    30.142857142857142
+  ],
+  &quot;reconciliation_error&quot;: 2.842170943040401e-14,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0039792&quot;,
+  &quot;name&quot;: &quot;Devontez Walker&quot;,
+  &quot;position&quot;: &quot;WR&quot;,
+  &quot;team&quot;: &quot;BAL&quot;,
+  &quot;actual_team&quot;: &quot;BAL&quot;,
+  &quot;week&quot;: 11,
+  &quot;lead_week&quot;: 2,
+  &quot;component&quot;: &quot;kick_return_yards&quot;,
+  &quot;pregame_component_rank&quot;: 64,
+  &quot;rank_band&quot;: &quot;49+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 4.595703125,
+  &quot;actual&quot;: 211.0,
+  &quot;error&quot;: -206.404296875,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -183.47481511544012,
+    &quot;implied_kick_return_yards_per_kick_returns&quot;: -22.929481759559877
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_kick_return_yards_per_kick_returns&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    0.193359375,
+    23.767676767676768
+  ],
+  &quot;actual_factors&quot;: [
+    7.0,
+    30.142857142857142
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_2&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0039792&quot;,
+  &quot;name&quot;: &quot;Devontez Walker&quot;,
+  &quot;position&quot;: &quot;WR&quot;,
+  &quot;team&quot;: &quot;BAL&quot;,
+  &quot;actual_team&quot;: &quot;BAL&quot;,
+  &quot;week&quot;: 11,
+  &quot;lead_week&quot;: 2,
+  &quot;component&quot;: &quot;kick_return_yards&quot;,
+  &quot;pregame_component_rank&quot;: 63,
+  &quot;rank_band&quot;: &quot;49+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 4.685546875,
+  &quot;actual&quot;: 211.0,
+  &quot;error&quot;: -206.314453125,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -186.405127847413,
+    &quot;implied_kick_return_yards_per_kick_returns&quot;: -19.909325277586994
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_kick_return_yards_per_kick_returns&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    0.1904296875,
+    24.605128205128207
+  ],
+  &quot;actual_factors&quot;: [
+    7.0,
+    30.142857142857142
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_0&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0039792&quot;,
+  &quot;name&quot;: &quot;Devontez Walker&quot;,
+  &quot;position&quot;: &quot;WR&quot;,
+  &quot;team&quot;: &quot;BAL&quot;,
+  &quot;actual_team&quot;: &quot;BAL&quot;,
+  &quot;week&quot;: 11,
+  &quot;lead_week&quot;: 2,
+  &quot;component&quot;: &quot;kick_return_yards&quot;,
+  &quot;pregame_component_rank&quot;: 61,
+  &quot;rank_band&quot;: &quot;49+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 5.06640625,
+  &quot;actual&quot;: 211.0,
+  &quot;error&quot;: -205.93359375,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -186.77107752958392,
+    &quot;implied_kick_return_yards_per_kick_returns&quot;: -19.1625162204161
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_kick_return_yards_per_kick_returns&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    0.2041015625,
+    24.822966507177032
+  ],
+  &quot;actual_factors&quot;: [
+    7.0,
+    30.142857142857142
+  ],
+  &quot;reconciliation_error&quot;: -2.842170943040401e-14,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B1_SHRUNK_VOLUME_RATE_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0034855&quot;,
+  &quot;name&quot;: &quot;Baker Mayfield&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;TB&quot;,
+  &quot;actual_team&quot;: &quot;TB&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 31,
+  &quot;rank_band&quot;: &quot;25+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 117.91796875,
+  &quot;actual&quot;: 323.0,
+  &quot;error&quot;: -205.08203125,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -193.45559688877233,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: -37.1859214803719,
+    &quot;implied_passing_yards_per_passing_completions&quot;: 25.55948711914424
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    17.7666015625,
+    0.5675259715275106,
+    11.694721549636803
+  ],
+  &quot;actual_factors&quot;: [
+    46.0,
+    0.6739130434782609,
+    10.419354838709678
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B1_SHRUNK_VOLUME_RATE_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0040014&quot;,
+  &quot;name&quot;: &quot;Kyle McCord&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;MIA&quot;,
+  &quot;actual_team&quot;: &quot;MIA&quot;,
+  &quot;week&quot;: 10,
+  &quot;lead_week&quot;: 1,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 82,
+  &quot;rank_band&quot;: &quot;25+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 7.8017578125,
+  &quot;actual&quot;: 209.0,
+  &quot;error&quot;: -201.1982421875,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -198.07247339656783,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: 13.311755087121172,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -16.43752387805336
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    1.2373046875,
+    0.5998421468034728,
+    10.511842105263158
+  ],
+  &quot;actual_factors&quot;: [
+    32.0,
+    0.53125,
+    12.294117647058824
+  ],
+  &quot;reconciliation_error&quot;: -2.842170943040401e-14,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_0&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0039851&quot;,
+  &quot;name&quot;: &quot;Drake Maye&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;NE&quot;,
+  &quot;actual_team&quot;: &quot;NE&quot;,
+  &quot;week&quot;: 10,
+  &quot;lead_week&quot;: 1,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 2,
+  &quot;rank_band&quot;: &quot;1-12&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 248.39453125,
+  &quot;actual&quot;: 48.0,
+  &quot;error&quot;: 200.39453125,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: 287.06041742470995,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: -28.779570188099303,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -57.886315986610654
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    34.009765625,
+    0.6349279274105554,
+    11.503075253256151
+  ],
+  &quot;actual_factors&quot;: [
+    4.0,
+    0.75,
+    16.0
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_4&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0039164&quot;,
+  &quot;name&quot;: &quot;Anthony Richardson Sr.&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;IND&quot;,
+  &quot;actual_team&quot;: &quot;IND&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 33,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 198.0,
+  &quot;error&quot;: -198.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -25.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_3&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0039164&quot;,
+  &quot;name&quot;: &quot;Anthony Richardson Sr.&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;IND&quot;,
+  &quot;actual_team&quot;: &quot;IND&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 33,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 198.0,
+  &quot;error&quot;: -198.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -25.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_2&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0039164&quot;,
+  &quot;name&quot;: &quot;Anthony Richardson Sr.&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;IND&quot;,
+  &quot;actual_team&quot;: &quot;IND&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 33,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 198.0,
+  &quot;error&quot;: -198.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -25.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0039164&quot;,
+  &quot;name&quot;: &quot;Anthony Richardson Sr.&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;IND&quot;,
+  &quot;actual_team&quot;: &quot;IND&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 33,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 198.0,
+  &quot;error&quot;: -198.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -25.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_0&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0039164&quot;,
+  &quot;name&quot;: &quot;Anthony Richardson Sr.&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;IND&quot;,
+  &quot;actual_team&quot;: &quot;IND&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 33,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 198.0,
+  &quot;error&quot;: -198.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -25.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;SLEEPER_EXPLICIT_FIELDS&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0038128&quot;,
+  &quot;name&quot;: &quot;Malik Willis&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;MIA&quot;,
+  &quot;actual_team&quot;: &quot;MIA&quot;,
+  &quot;week&quot;: 11,
+  &quot;lead_week&quot;: 2,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 23,
+  &quot;rank_band&quot;: &quot;13-24&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 197.7,
+  &quot;actual&quot;: 0.0,
+  &quot;error&quot;: 197.7,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: 30.26,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B0_ROLLING_COMPONENTS_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0039164&quot;,
+  &quot;name&quot;: &quot;Anthony Richardson Sr.&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;IND&quot;,
+  &quot;actual_team&quot;: &quot;IND&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 47,
+  &quot;rank_band&quot;: &quot;25+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 1.6435546875,
+  &quot;actual&quot;: 198.0,
+  &quot;error&quot;: -196.3564453125,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -127.54979749602673,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: 5.372803740247272,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -74.17945155672057
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    0.6748046875,
+    0.5991316931982634,
+    4.065217391304348
+  ],
+  &quot;actual_factors&quot;: [
+    25.0,
+    0.56,
+    14.142857142857142
+  ],
+  &quot;reconciliation_error&quot;: -2.842170943040401e-14,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;SLEEPER_EXPLICIT_FIELDS&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0035228&quot;,
+  &quot;name&quot;: &quot;Kyler Murray&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;MIN&quot;,
+  &quot;actual_team&quot;: &quot;MIN&quot;,
+  &quot;week&quot;: 11,
+  &quot;lead_week&quot;: 2,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 25,
+  &quot;rank_band&quot;: &quot;25+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 196.23,
+  &quot;actual&quot;: 0.0,
+  &quot;error&quot;: 196.23,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: 32.04,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B0_ROLLING_COMPONENTS_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0036442&quot;,
+  &quot;name&quot;: &quot;Joe Burrow&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;CIN&quot;,
+  &quot;actual_team&quot;: &quot;CIN&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 1,
+  &quot;rank_band&quot;: &quot;1-12&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 329.1376953125,
+  &quot;actual&quot;: 141.0,
+  &quot;error&quot;: 188.1376953125,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: 140.65653613950883,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: 59.72799037794104,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -12.24683120494985
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    35.9248046875,
+    0.7535814282219262,
+    12.157744751460934
+  ],
+  &quot;actual_factors&quot;: [
+    19.0,
+    0.5789473684210527,
+    12.818181818181818
+  ],
+  &quot;reconciliation_error&quot;: 2.842170943040401e-14,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_4&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0038476&quot;,
+  &quot;name&quot;: &quot;Tommy DeVito&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;NE&quot;,
+  &quot;actual_team&quot;: &quot;NE&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 33,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 188.0,
+  &quot;error&quot;: -188.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -22.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_3&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0038476&quot;,
+  &quot;name&quot;: &quot;Tommy DeVito&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;NE&quot;,
+  &quot;actual_team&quot;: &quot;NE&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 33,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 188.0,
+  &quot;error&quot;: -188.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -22.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_2&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0038476&quot;,
+  &quot;name&quot;: &quot;Tommy DeVito&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;NE&quot;,
+  &quot;actual_team&quot;: &quot;NE&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 33,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 188.0,
+  &quot;error&quot;: -188.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -22.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0038476&quot;,
+  &quot;name&quot;: &quot;Tommy DeVito&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;NE&quot;,
+  &quot;actual_team&quot;: &quot;NE&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 33,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 188.0,
+  &quot;error&quot;: -188.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -22.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_0&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0038476&quot;,
+  &quot;name&quot;: &quot;Tommy DeVito&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;NE&quot;,
+  &quot;actual_team&quot;: &quot;NE&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 33,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 188.0,
+  &quot;error&quot;: -188.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -22.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B0_ROLLING_COMPONENTS_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0035704&quot;,
+  &quot;name&quot;: &quot;Drew Lock&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;SEA&quot;,
+  &quot;actual_team&quot;: &quot;SEA&quot;,
+  &quot;week&quot;: 10,
+  &quot;lead_week&quot;: 1,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 31,
+  &quot;rank_band&quot;: &quot;25+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 56.19140625,
+  &quot;actual&quot;: 240.0,
+  &quot;error&quot;: -183.80859375,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -83.43552653427307,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: -23.62471147394801,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -76.74835574177892
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    8.73828125,
+    0.6890925346446133,
+    9.331819656179047
+  ],
+  &quot;actual_factors&quot;: [
+    17.0,
+    0.8235294117647058,
+    17.142857142857142
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B0_ROLLING_COMPONENTS_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0038476&quot;,
+  &quot;name&quot;: &quot;Tommy DeVito&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;NE&quot;,
+  &quot;actual_team&quot;: &quot;NE&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 44,
+  &quot;rank_band&quot;: &quot;25+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 6.4619140625,
+  &quot;actual&quot;: 188.0,
+  &quot;error&quot;: -181.5380859375,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -174.7584570307841,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: -80.15844139374475,
+    &quot;implied_passing_yards_per_passing_completions&quot;: 73.37881248702882
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    1.0029296875,
+    0.29892891918208375,
+    21.553745928338763
+  ],
+  &quot;actual_factors&quot;: [
+    22.0,
+    0.7727272727272727,
+    11.058823529411764
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B0_ROLLING_COMPONENTS_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0036912&quot;,
+  &quot;name&quot;: &quot;DeVonta Smith&quot;,
+  &quot;position&quot;: &quot;WR&quot;,
+  &quot;team&quot;: &quot;PHI&quot;,
+  &quot;actual_team&quot;: &quot;PHI&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;receiving_yards&quot;,
+  &quot;pregame_component_rank&quot;: 71,
+  &quot;rank_band&quot;: &quot;49+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 18.5810546875,
+  &quot;actual&quot;: 200.0,
+  &quot;error&quot;: -181.4189453125,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -96.93614503406266,
+    &quot;implied_receptions_per_targets&quot;: -39.91696537543715,
+    &quot;implied_receiving_yards_per_receptions&quot;: -44.56583490300022
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_receptions_per_targets&quot;,
+    &quot;implied_receiving_yards_per_receptions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    3.6142578125,
+    0.48608484193461227,
+    10.576431350750417
+  ],
+  &quot;actual_factors&quot;: [
+    14.0,
+    0.7857142857142857,
+    18.181818181818183
+  ],
+  &quot;reconciliation_error&quot;: -2.842170943040401e-14,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B0_ROLLING_COMPONENTS_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0033119&quot;,
+  &quot;name&quot;: &quot;Jacoby Brissett&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;BAL&quot;,
+  &quot;actual_team&quot;: &quot;BAL&quot;,
+  &quot;week&quot;: 10,
+  &quot;lead_week&quot;: 1,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 24,
+  &quot;rank_band&quot;: &quot;13-24&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 158.9619140625,
+  &quot;actual&quot;: 340.0,
+  &quot;error&quot;: -181.0380859375,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -138.6001226008134,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: -37.08406990403378,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -5.353893432652848
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    27.275390625,
+    0.5781596849266022,
+    10.080319544216001
+  ],
+  &quot;actual_factors&quot;: [
+    49.0,
+    0.673469387755102,
+    10.303030303030303
+  ],
+  &quot;reconciliation_error&quot;: -2.842170943040401e-14,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_4&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0040464&quot;,
+  &quot;name&quot;: &quot;DJ Uiagalelei&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;LAC&quot;,
+  &quot;actual_team&quot;: &quot;LAC&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 33,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 180.0,
+  &quot;error&quot;: -180.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -34.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_3&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0040464&quot;,
+  &quot;name&quot;: &quot;DJ Uiagalelei&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;LAC&quot;,
+  &quot;actual_team&quot;: &quot;LAC&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 33,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 180.0,
+  &quot;error&quot;: -180.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -34.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_2&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0040464&quot;,
+  &quot;name&quot;: &quot;DJ Uiagalelei&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;LAC&quot;,
+  &quot;actual_team&quot;: &quot;LAC&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 33,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 180.0,
+  &quot;error&quot;: -180.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -34.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0040464&quot;,
+  &quot;name&quot;: &quot;DJ Uiagalelei&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;LAC&quot;,
+  &quot;actual_team&quot;: &quot;LAC&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 33,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 180.0,
+  &quot;error&quot;: -180.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -34.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_0&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0040464&quot;,
+  &quot;name&quot;: &quot;DJ Uiagalelei&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;LAC&quot;,
+  &quot;actual_team&quot;: &quot;LAC&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 33,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 180.0,
+  &quot;error&quot;: -180.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -34.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B0_ROLLING_COMPONENTS_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0034857&quot;,
+  &quot;name&quot;: &quot;Josh Allen&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;BUF&quot;,
+  &quot;actual_team&quot;: &quot;BUF&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 7,
+  &quot;rank_band&quot;: &quot;1-12&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 259.451171875,
+  &quot;actual&quot;: 81.0,
+  &quot;error&quot;: 178.451171875,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: 67.7873840660472,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: 50.857465952319096,
+    &quot;implied_passing_yards_per_passing_completions&quot;: 59.806321856633694
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    32.748046875,
+    0.6622234150414504,
+    11.963705138019543
+  ],
+  &quot;actual_factors&quot;: [
+    21.0,
+    0.47619047619047616,
+    8.1
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;SLEEPER_EXPLICIT_FIELDS&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0034857&quot;,
+  &quot;name&quot;: &quot;Josh Allen&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;BUF&quot;,
+  &quot;actual_team&quot;: &quot;BUF&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 10,
+  &quot;rank_band&quot;: &quot;1-12&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 259.12,
+  &quot;actual&quot;: 81.0,
+  &quot;error&quot;: 178.12,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: 67.2716941498802,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: 47.15110720768867,
+    &quot;implied_passing_yards_per_passing_completions&quot;: 63.697198642431125
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    32.64,
+    0.6461397058823529,
+    12.286391654812707
+  ],
+  &quot;actual_factors&quot;: [
+    21.0,
+    0.47619047619047616,
+    8.1
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_0&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0036912&quot;,
+  &quot;name&quot;: &quot;DeVonta Smith&quot;,
+  &quot;position&quot;: &quot;WR&quot;,
+  &quot;team&quot;: &quot;PHI&quot;,
+  &quot;actual_team&quot;: &quot;PHI&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;receiving_yards&quot;,
+  &quot;pregame_component_rank&quot;: 86,
+  &quot;rank_band&quot;: &quot;49+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 22.0712890625,
+  &quot;actual&quot;: 200.0,
+  &quot;error&quot;: -177.9287109375,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -113.12020652750009,
+    &quot;implied_receptions_per_targets&quot;: -19.09705034190784,
+    &quot;implied_receiving_yards_per_receptions&quot;: -45.7114540680921
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_receptions_per_targets&quot;,
+    &quot;implied_receiving_yards_per_receptions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    3.1708984375,
+    0.6402833384662766,
+    10.87109187109187
+  ],
+  &quot;actual_factors&quot;: [
+    14.0,
+    0.7857142857142857,
+    18.181818181818183
+  ],
+  &quot;reconciliation_error&quot;: -2.842170943040401e-14,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B1_SHRUNK_VOLUME_RATE_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0038400&quot;,
+  &quot;name&quot;: &quot;Tanner McKee&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;PHI&quot;,
+  &quot;actual_team&quot;: &quot;PHI&quot;,
+  &quot;week&quot;: 11,
+  &quot;lead_week&quot;: 2,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 21,
+  &quot;rank_band&quot;: &quot;13-24&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 177.10546875,
+  &quot;actual&quot;: 0.0,
+  &quot;error&quot;: 177.10546875,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: 29.6083984375,
+  &quot;team_budget_scope&quot;: &quot;COMPLETE_OBSERVED_ACTOR_SUM&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_2&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0036912&quot;,
+  &quot;name&quot;: &quot;DeVonta Smith&quot;,
+  &quot;position&quot;: &quot;WR&quot;,
+  &quot;team&quot;: &quot;PHI&quot;,
+  &quot;actual_team&quot;: &quot;PHI&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;receiving_yards&quot;,
+  &quot;pregame_component_rank&quot;: 83,
+  &quot;rank_band&quot;: &quot;49+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 24.349609375,
+  &quot;actual&quot;: 200.0,
+  &quot;error&quot;: -175.650390625,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -117.40417071071596,
+    &quot;implied_receptions_per_targets&quot;: -17.576807271108002,
+    &quot;implied_receiving_yards_per_receptions&quot;: -40.66941264317606
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_receptions_per_targets&quot;,
+    &quot;implied_receiving_yards_per_receptions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    3.1708984375,
+    0.6547582383738836,
+    11.728127939793039
+  ],
+  &quot;actual_factors&quot;: [
+    14.0,
+    0.7857142857142857,
+    18.181818181818183
+  ],
+  &quot;reconciliation_error&quot;: -2.842170943040401e-14,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0036912&quot;,
+  &quot;name&quot;: &quot;DeVonta Smith&quot;,
+  &quot;position&quot;: &quot;WR&quot;,
+  &quot;team&quot;: &quot;PHI&quot;,
+  &quot;actual_team&quot;: &quot;PHI&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;receiving_yards&quot;,
+  &quot;pregame_component_rank&quot;: 82,
+  &quot;rank_band&quot;: &quot;49+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 24.349609375,
+  &quot;actual&quot;: 200.0,
+  &quot;error&quot;: -175.650390625,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -117.40417071071596,
+    &quot;implied_receptions_per_targets&quot;: -17.576807271108002,
+    &quot;implied_receiving_yards_per_receptions&quot;: -40.66941264317606
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_receptions_per_targets&quot;,
+    &quot;implied_receiving_yards_per_receptions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    3.1708984375,
+    0.6547582383738836,
+    11.728127939793039
+  ],
+  &quot;actual_factors&quot;: [
+    14.0,
+    0.7857142857142857,
+    18.181818181818183
+  ],
+  &quot;reconciliation_error&quot;: -2.842170943040401e-14,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B1_SHRUNK_VOLUME_RATE_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0036912&quot;,
+  &quot;name&quot;: &quot;DeVonta Smith&quot;,
+  &quot;position&quot;: &quot;WR&quot;,
+  &quot;team&quot;: &quot;PHI&quot;,
+  &quot;actual_team&quot;: &quot;PHI&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;receiving_yards&quot;,
+  &quot;pregame_component_rank&quot;: 87,
+  &quot;rank_band&quot;: &quot;49+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 24.6875,
+  &quot;actual&quot;: 200.0,
+  &quot;error&quot;: -175.3125,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -105.45098350941524,
+    &quot;implied_receptions_per_targets&quot;: -30.678223806383475,
+    &quot;implied_receiving_yards_per_receptions&quot;: -39.18329268420132
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_receptions_per_targets&quot;,
+    &quot;implied_receiving_yards_per_receptions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    3.703125,
+    0.5638185654008439,
+    11.824134705332087
+  ],
+  &quot;actual_factors&quot;: [
+    14.0,
+    0.7857142857142857,
+    18.181818181818183
+  ],
+  &quot;reconciliation_error&quot;: -2.842170943040401e-14,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_4&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0036912&quot;,
+  &quot;name&quot;: &quot;DeVonta Smith&quot;,
+  &quot;position&quot;: &quot;WR&quot;,
+  &quot;team&quot;: &quot;PHI&quot;,
+  &quot;actual_team&quot;: &quot;PHI&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;receiving_yards&quot;,
+  &quot;pregame_component_rank&quot;: 74,
+  &quot;rank_band&quot;: &quot;49+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 25.3916015625,
+  &quot;actual&quot;: 200.0,
+  &quot;error&quot;: -174.6083984375,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -122.71246392197267,
+    &quot;implied_receptions_per_targets&quot;: -18.464844441810964,
+    &quot;implied_receiving_yards_per_receptions&quot;: -33.4310900737164
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_receptions_per_targets&quot;,
+    &quot;implied_receiving_yards_per_receptions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    3.041015625,
+    0.6509312780989082,
+    12.827331031080414
+  ],
+  &quot;actual_factors&quot;: [
+    14.0,
+    0.7857142857142857,
+    18.181818181818183
+  ],
+  &quot;reconciliation_error&quot;: -2.842170943040401e-14,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B0_ROLLING_COMPONENTS_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0041562&quot;,
+  &quot;name&quot;: &quot;Fernando Mendoza&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;LV&quot;,
+  &quot;actual_team&quot;: &quot;LV&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 48,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 174.0,
+  &quot;error&quot;: -174.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -15.0,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_3&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0036912&quot;,
+  &quot;name&quot;: &quot;DeVonta Smith&quot;,
+  &quot;position&quot;: &quot;WR&quot;,
+  &quot;team&quot;: &quot;PHI&quot;,
+  &quot;actual_team&quot;: &quot;PHI&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;receiving_yards&quot;,
+  &quot;pregame_component_rank&quot;: 78,
+  &quot;rank_band&quot;: &quot;49+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 27.0595703125,
+  &quot;actual&quot;: 200.0,
+  &quot;error&quot;: -172.9404296875,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -121.69899566704038,
+    &quot;implied_receptions_per_targets&quot;: -19.543637539315796,
+    &quot;implied_receiving_yards_per_receptions&quot;: -31.69779648114386
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_receptions_per_targets&quot;,
+    &quot;implied_receiving_yards_per_receptions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    3.193359375,
+    0.6452599388379205,
+    13.132227488151658
+  ],
+  &quot;actual_factors&quot;: [
+    14.0,
+    0.7857142857142857,
+    18.181818181818183
+  ],
+  &quot;reconciliation_error&quot;: -2.842170943040401e-14,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B0_ROLLING_COMPONENTS_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0040464&quot;,
+  &quot;name&quot;: &quot;DJ Uiagalelei&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;LAC&quot;,
+  &quot;actual_team&quot;: &quot;LAC&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 42,
+  &quot;rank_band&quot;: &quot;25+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 12.0,
+  &quot;actual&quot;: 180.0,
+  &quot;error&quot;: -168.0,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -128.5357359871975,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: -35.82175888497773,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -3.6425051278247533
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    3.72265625,
+    0.2804302203567681,
+    11.494855004677268
+  ],
+  &quot;actual_factors&quot;: [
+    34.0,
+    0.4411764705882353,
+    12.0
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B1_SHRUNK_VOLUME_RATE_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0033119&quot;,
+  &quot;name&quot;: &quot;Jacoby Brissett&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;BAL&quot;,
+  &quot;actual_team&quot;: &quot;BAL&quot;,
+  &quot;week&quot;: 10,
+  &quot;lead_week&quot;: 1,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 24,
+  &quot;rank_band&quot;: &quot;13-24&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 173.5986328125,
+  &quot;actual&quot;: 340.0,
+  &quot;error&quot;: -166.4013671875,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -127.86149088567997,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: -34.81943146316102,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -3.7204448386590436
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    29.158203125,
+    0.5864090026123652,
+    10.152778571020617
+  ],
+  &quot;actual_factors&quot;: [
+    49.0,
+    0.673469387755102,
+    10.303030303030303
+  ],
+  &quot;reconciliation_error&quot;: -2.842170943040401e-14,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_4&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0034857&quot;,
+  &quot;name&quot;: &quot;Josh Allen&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;BUF&quot;,
+  &quot;actual_team&quot;: &quot;BUF&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 11,
+  &quot;rank_band&quot;: &quot;1-12&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 245.6796875,
+  &quot;actual&quot;: 81.0,
+  &quot;error&quot;: 164.6796875,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: 64.4546376297767,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: 51.3502490978177,
+    &quot;implied_passing_yards_per_passing_completions&quot;: 48.87480077240561
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    32.498046875,
+    0.6723961776549071,
+    11.243117626027887
+  ],
+  &quot;actual_factors&quot;: [
+    21.0,
+    0.47619047619047616,
+    8.1
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B1_SHRUNK_VOLUME_RATE_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0041562&quot;,
+  &quot;name&quot;: &quot;Fernando Mendoza&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;LV&quot;,
+  &quot;actual_team&quot;: &quot;LV&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 78,
+  &quot;rank_band&quot;: &quot;25+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 9.5009765625,
+  &quot;actual&quot;: 174.0,
+  &quot;error&quot;: -164.4990234375,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -117.35266529457067,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: -15.098117572569647,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -32.04824057035968
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    1.5556640625,
+    0.60075329566855,
+    10.16614420062696
+  ],
+  &quot;actual_factors&quot;: [
+    15.0,
+    0.7333333333333333,
+    15.818181818181818
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_0&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0036900&quot;,
+  &quot;name&quot;: &quot;Ja&#x27;Marr Chase&quot;,
+  &quot;position&quot;: &quot;WR&quot;,
+  &quot;team&quot;: &quot;CIN&quot;,
+  &quot;actual_team&quot;: &quot;CIN&quot;,
+  &quot;week&quot;: 10,
+  &quot;lead_week&quot;: 1,
+  &quot;component&quot;: &quot;receiving_yards&quot;,
+  &quot;pregame_component_rank&quot;: 3,
+  &quot;rank_band&quot;: &quot;1-24&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 67.373046875,
+  &quot;actual&quot;: 231.0,
+  &quot;error&quot;: -163.626953125,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -52.62851680892907,
+    &quot;implied_receptions_per_targets&quot;: -25.11025993574942,
+    &quot;implied_receiving_yards_per_receptions&quot;: -85.8881763803215
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_receptions_per_targets&quot;,
+    &quot;implied_receiving_yards_per_receptions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    9.458984375,
+    0.6541399958703283,
+    10.888573232323232
+  ],
+  &quot;actual_factors&quot;: [
+    14.0,
+    0.7857142857142857,
+    21.0
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B1_SHRUNK_VOLUME_RATE_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0036442&quot;,
+  &quot;name&quot;: &quot;Joe Burrow&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;CIN&quot;,
+  &quot;actual_team&quot;: &quot;CIN&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 1,
+  &quot;rank_band&quot;: &quot;1-12&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 303.6328125,
+  &quot;actual&quot;: 141.0,
+  &quot;error&quot;: 162.6328125,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: 115.86708675435149,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: 59.30118520951293,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -12.535459463864399
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    32.8759765625,
+    0.7628694489826229,
+    12.106533759053033
+  ],
+  &quot;actual_factors&quot;: [
+    19.0,
+    0.5789473684210527,
+    12.818181818181818
+  ],
+  &quot;reconciliation_error&quot;: 2.842170943040401e-14,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B1_SHRUNK_VOLUME_RATE_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0034857&quot;,
+  &quot;name&quot;: &quot;Josh Allen&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;BUF&quot;,
+  &quot;actual_team&quot;: &quot;BUF&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 10,
+  &quot;rank_band&quot;: &quot;1-12&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 243.4619140625,
+  &quot;actual&quot;: 81.0,
+  &quot;error&quot;: 162.4619140625,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: 59.02786866142509,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: 48.90017029347525,
+    &quot;implied_passing_yards_per_passing_completions&quot;: 54.53387510759963
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    31.359375,
+    0.6624314897857498,
+    11.71986649116209
+  ],
+  &quot;actual_factors&quot;: [
+    21.0,
+    0.47619047619047616,
+    8.1
+  ],
+  &quot;reconciliation_error&quot;: -2.842170943040401e-14,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B1_SHRUNK_VOLUME_RATE_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0039164&quot;,
+  &quot;name&quot;: &quot;Anthony Richardson Sr.&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;IND&quot;,
+  &quot;actual_team&quot;: &quot;IND&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 47,
+  &quot;rank_band&quot;: &quot;25+&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 35.572265625,
+  &quot;actual&quot;: 198.0,
+  &quot;error&quot;: -162.427734375,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -144.80751959902074,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: 18.61011093689959,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -36.23032571287888
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    5.330078125,
+    0.6575668743129351,
+    10.14934522151017
+  ],
+  &quot;actual_factors&quot;: [
+    25.0,
+    0.56,
+    14.142857142857142
+  ],
+  &quot;reconciliation_error&quot;: -2.842170943040401e-14,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0034857&quot;,
+  &quot;name&quot;: &quot;Josh Allen&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;BUF&quot;,
+  &quot;actual_team&quot;: &quot;BUF&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 10,
+  &quot;rank_band&quot;: &quot;1-12&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 243.212890625,
+  &quot;actual&quot;: 81.0,
+  &quot;error&quot;: 162.212890625,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: 64.65959181367707,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: 48.248275427860555,
+    &quot;implied_passing_yards_per_passing_completions&quot;: 49.30502338346238
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    32.6357421875,
+    0.6594751488674108,
+    11.300421979218658
+  ],
+  &quot;actual_factors&quot;: [
+    21.0,
+    0.47619047619047616,
+    8.1
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_3&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0034857&quot;,
+  &quot;name&quot;: &quot;Josh Allen&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;BUF&quot;,
+  &quot;actual_team&quot;: &quot;BUF&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 13,
+  &quot;rank_band&quot;: &quot;13-24&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 243.11328125,
+  &quot;actual&quot;: 81.0,
+  &quot;error&quot;: 162.11328125,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: 64.2526564843549,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: 50.22494358204997,
+    &quot;implied_passing_yards_per_passing_completions&quot;: 47.635681183595096
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    32.5458984375,
+    0.6686770486392415,
+    11.171101637873008
+  ],
+  &quot;actual_factors&quot;: [
+    21.0,
+    0.47619047619047616,
+    8.1
+  ],
+  &quot;reconciliation_error&quot;: -2.842170943040401e-14,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_2&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0034857&quot;,
+  &quot;name&quot;: &quot;Josh Allen&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;BUF&quot;,
+  &quot;actual_team&quot;: &quot;BUF&quot;,
+  &quot;week&quot;: 12,
+  &quot;lead_week&quot;: 3,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 10,
+  &quot;rank_band&quot;: &quot;1-12&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 243.0712890625,
+  &quot;actual&quot;: 81.0,
+  &quot;error&quot;: 162.0712890625,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: 64.86168041417665,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: 48.20652412442355,
+    &quot;implied_passing_yards_per_passing_completions&quot;: 49.003084523899815
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    32.6875,
+    0.6593570745697896,
+    11.277979157227005
+  ],
+  &quot;actual_factors&quot;: [
+    21.0,
+    0.47619047619047616,
+    8.1
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_0&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0036442&quot;,
+  &quot;name&quot;: &quot;Joe Burrow&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;CIN&quot;,
+  &quot;actual_team&quot;: &quot;CIN&quot;,
+  &quot;week&quot;: 10,
+  &quot;lead_week&quot;: 1,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 1,
+  &quot;rank_band&quot;: &quot;1-12&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 248.4326171875,
+  &quot;actual&quot;: 409.0,
+  &quot;error&quot;: -160.5673828125,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -76.45711057426013,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: -60.664675202093456,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -23.44559703614641
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    34.6875,
+    0.6589245495495496,
+    10.869258705404828
+  ],
+  &quot;actual_factors&quot;: [
+    44.0,
+    0.7954545454545454,
+    11.685714285714285
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_2&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0036900&quot;,
+  &quot;name&quot;: &quot;Ja&#x27;Marr Chase&quot;,
+  &quot;position&quot;: &quot;WR&quot;,
+  &quot;team&quot;: &quot;CIN&quot;,
+  &quot;actual_team&quot;: &quot;CIN&quot;,
+  &quot;week&quot;: 10,
+  &quot;lead_week&quot;: 1,
+  &quot;component&quot;: &quot;receiving_yards&quot;,
+  &quot;pregame_component_rank&quot;: 4,
+  &quot;rank_band&quot;: &quot;1-24&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 70.595703125,
+  &quot;actual&quot;: 231.0,
+  &quot;error&quot;: -160.404296875,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -54.14459857687759,
+    &quot;implied_receptions_per_targets&quot;: -23.275019287521186,
+    &quot;implied_receiving_yards_per_receptions&quot;: -82.98467901060121
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_receptions_per_targets&quot;,
+    &quot;implied_receiving_yards_per_receptions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    9.4130859375,
+    0.6649029982363316,
+    11.279450772351382
+  ],
+  &quot;actual_factors&quot;: [
+    14.0,
+    0.7857142857142857,
+    21.0
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0036900&quot;,
+  &quot;name&quot;: &quot;Ja&#x27;Marr Chase&quot;,
+  &quot;position&quot;: &quot;WR&quot;,
+  &quot;team&quot;: &quot;CIN&quot;,
+  &quot;actual_team&quot;: &quot;CIN&quot;,
+  &quot;week&quot;: 10,
+  &quot;lead_week&quot;: 1,
+  &quot;component&quot;: &quot;receiving_yards&quot;,
+  &quot;pregame_component_rank&quot;: 3,
+  &quot;rank_band&quot;: &quot;1-24&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 71.126953125,
+  &quot;actual&quot;: 231.0,
+  &quot;error&quot;: -159.873046875,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -55.30677269670844,
+    &quot;implied_receptions_per_targets&quot;: -22.446877193052707,
+    &quot;implied_receiving_yards_per_receptions&quot;: -82.11939698523886
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_receptions_per_targets&quot;,
+    &quot;implied_receiving_yards_per_receptions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    9.3408203125,
+    0.6692106638787245,
+    11.37853460396813
+  ],
+  &quot;actual_factors&quot;: [
+    14.0,
+    0.7857142857142857,
+    21.0
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_4&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0036900&quot;,
+  &quot;name&quot;: &quot;Ja&#x27;Marr Chase&quot;,
+  &quot;position&quot;: &quot;WR&quot;,
+  &quot;team&quot;: &quot;CIN&quot;,
+  &quot;actual_team&quot;: &quot;CIN&quot;,
+  &quot;week&quot;: 10,
+  &quot;lead_week&quot;: 1,
+  &quot;component&quot;: &quot;receiving_yards&quot;,
+  &quot;pregame_component_rank&quot;: 8,
+  &quot;rank_band&quot;: &quot;1-24&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 72.2099609375,
+  &quot;actual&quot;: 231.0,
+  &quot;error&quot;: -158.7900390625,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -52.558849719658,
+    &quot;implied_receptions_per_targets&quot;: -25.366340471219527,
+    &quot;implied_receiving_yards_per_receptions&quot;: -80.86484887162248
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_receptions_per_targets&quot;,
+    &quot;implied_receiving_yards_per_receptions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    9.5546875,
+    0.6556623058053965,
+    11.526578332034294
+  ],
+  &quot;actual_factors&quot;: [
+    14.0,
+    0.7857142857142857,
+    21.0
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_0&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0037834&quot;,
+  &quot;name&quot;: &quot;Brock Purdy&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;SF&quot;,
+  &quot;actual_team&quot;: &quot;SF&quot;,
+  &quot;week&quot;: 10,
+  &quot;lead_week&quot;: 1,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 14,
+  &quot;rank_band&quot;: &quot;13-24&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 230.8896484375,
+  &quot;actual&quot;: 389.0,
+  &quot;error&quot;: -158.1103515625,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: 44.3401815545207,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: -60.65000545050976,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -141.80052766651102
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    32.2763671875,
+    0.6450636894496384,
+    11.089634146341464
+  ],
+  &quot;actual_factors&quot;: [
+    28.0,
+    0.7857142857142857,
+    17.681818181818183
+  ],
+  &quot;reconciliation_error&quot;: -8.526512829121202e-14,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_3&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0036900&quot;,
+  &quot;name&quot;: &quot;Ja&#x27;Marr Chase&quot;,
+  &quot;position&quot;: &quot;WR&quot;,
+  &quot;team&quot;: &quot;CIN&quot;,
+  &quot;actual_team&quot;: &quot;CIN&quot;,
+  &quot;week&quot;: 10,
+  &quot;lead_week&quot;: 1,
+  &quot;component&quot;: &quot;receiving_yards&quot;,
+  &quot;pregame_component_rank&quot;: 5,
+  &quot;rank_band&quot;: &quot;1-24&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 73.625,
+  &quot;actual&quot;: 231.0,
+  &quot;error&quot;: -157.375,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -55.06167480683971,
+    &quot;implied_receptions_per_targets&quot;: -26.433734589385136,
+    &quot;implied_receiving_yards_per_receptions&quot;: -75.87959060377514
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_receptions_per_targets&quot;,
+    &quot;implied_receiving_yards_per_receptions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    9.3984375,
+    0.6512884455527848,
+    12.028079132099553
+  ],
+  &quot;actual_factors&quot;: [
+    14.0,
+    0.7857142857142857,
+    21.0
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_2&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0037834&quot;,
+  &quot;name&quot;: &quot;Brock Purdy&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;SF&quot;,
+  &quot;actual_team&quot;: &quot;SF&quot;,
+  &quot;week&quot;: 10,
+  &quot;lead_week&quot;: 1,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 18,
+  &quot;rank_band&quot;: &quot;13-24&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 232.78515625,
+  &quot;actual&quot;: 389.0,
+  &quot;error&quot;: -156.21484375,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: 44.50430702341461,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: -56.32493432542537,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -144.3942164479893
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    32.2763671875,
+    0.6547456960455055,
+    11.015341959334565
+  ],
+  &quot;actual_factors&quot;: [
+    28.0,
+    0.7857142857142857,
+    17.681818181818183
+  ],
+  &quot;reconciliation_error&quot;: -5.684341886080802e-14,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0037834&quot;,
+  &quot;name&quot;: &quot;Brock Purdy&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;SF&quot;,
+  &quot;actual_team&quot;: &quot;SF&quot;,
+  &quot;week&quot;: 10,
+  &quot;lead_week&quot;: 1,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 17,
+  &quot;rank_band&quot;: &quot;13-24&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 232.78515625,
+  &quot;actual&quot;: 389.0,
+  &quot;error&quot;: -156.21484375,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: 44.50430702341461,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: -56.32493432542537,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -144.3942164479893
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    32.2763671875,
+    0.6547456960455055,
+    11.015341959334565
+  ],
+  &quot;actual_factors&quot;: [
+    28.0,
+    0.7857142857142857,
+    17.681818181818183
+  ],
+  &quot;reconciliation_error&quot;: -5.684341886080802e-14,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0036442&quot;,
+  &quot;name&quot;: &quot;Joe Burrow&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;CIN&quot;,
+  &quot;actual_team&quot;: &quot;CIN&quot;,
+  &quot;week&quot;: 10,
+  &quot;lead_week&quot;: 1,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 4,
+  &quot;rank_band&quot;: &quot;1-12&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 253.0263671875,
+  &quot;actual&quot;: 409.0,
+  &quot;error&quot;: -155.9736328125,
+  &quot;contributions&quot;: {
+    &quot;player_opportunities&quot;: -80.41956212747245,
+    &quot;implied_passing_completions_per_passing_attempts&quot;: -55.30168810459667,
+    &quot;implied_passing_yards_per_passing_completions&quot;: -20.25238258043088
+  },
+  &quot;status&quot;: &quot;DECOMPOSED&quot;,
+  &quot;factors&quot;: [
+    &quot;player_opportunities&quot;,
+    &quot;implied_passing_completions_per_passing_attempts&quot;,
+    &quot;implied_passing_yards_per_passing_completions&quot;
+  ],
+  &quot;forecast_factors&quot;: [
+    34.33203125,
+    0.6710376607122539,
+    10.982959603238523
+  ],
+  &quot;actual_factors&quot;: [
+    44.0,
+    0.7954545454545454,
+    11.685714285714285
+  ],
+  &quot;reconciliation_error&quot;: 0.0,
+  &quot;efficiencies_are_implied_from_means&quot;: true,
+  &quot;team_budget_scope&quot;: &quot;UNAVAILABLE_OR_TEAM_CHANGED&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B0_ROLLING_COMPONENTS_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0038400&quot;,
+  &quot;name&quot;: &quot;Tanner McKee&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;PHI&quot;,
+  &quot;actual_team&quot;: &quot;PHI&quot;,
+  &quot;week&quot;: 11,
+  &quot;lead_week&quot;: 2,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 21,
+  &quot;rank_band&quot;: &quot;13-24&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_ACTIVE&quot;,
+  &quot;forecast&quot;: 155.1728515625,
+  &quot;actual&quot;: 0.0,
+  &quot;error&quot;: 155.1728515625,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: 27.6591796875,
+  &quot;team_budget_scope&quot;: &quot;COMPLETE_OBSERVED_ACTOR_SUM&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;B0_ROLLING_COMPONENTS_V1&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0026300&quot;,
+  &quot;name&quot;: &quot;Josh Johnson&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;ARI&quot;,
+  &quot;actual_team&quot;: &quot;ARI&quot;,
+  &quot;week&quot;: 11,
+  &quot;lead_week&quot;: 2,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 36,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 155.0,
+  &quot;error&quot;: -155.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -31.0,
+  &quot;team_budget_scope&quot;: &quot;COMPLETE_OBSERVED_ACTOR_SUM&quot;
+}</pre></td></tr><tr><td><pre>{
+  &quot;model_id&quot;: &quot;RECOVERED_V2_STAGE_4&quot;,
+  &quot;canonical_player_id&quot;: &quot;00-0026300&quot;,
+  &quot;name&quot;: &quot;Josh Johnson&quot;,
+  &quot;position&quot;: &quot;QB&quot;,
+  &quot;team&quot;: &quot;ARI&quot;,
+  &quot;actual_team&quot;: &quot;ARI&quot;,
+  &quot;week&quot;: 11,
+  &quot;lead_week&quot;: 2,
+  &quot;component&quot;: &quot;passing_yards&quot;,
+  &quot;pregame_component_rank&quot;: 27,
+  &quot;rank_band&quot;: &quot;ZERO_FORECAST&quot;,
+  &quot;replay_only&quot;: false,
+  &quot;cutoff_activity_cohort&quot;: &quot;PROJECTED_LOW_OR_UNKNOWN&quot;,
+  &quot;forecast&quot;: 0.0,
+  &quot;actual&quot;: 155.0,
+  &quot;error&quot;: -155.0,
+  &quot;contributions&quot;: {},
+  &quot;status&quot;: &quot;ZERO_PARENT_UNIDENTIFIABLE&quot;,
+  &quot;opportunity_error&quot;: -31.0,
+  &quot;team_budget_scope&quot;: &quot;COMPLETE_OBSERVED_ACTOR_SUM&quot;
+}</pre></td></tr></table>
