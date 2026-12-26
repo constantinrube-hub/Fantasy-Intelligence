@@ -1,0 +1,111 @@
+{
+  "activation_eligible": false,
+  "blockers": [
+    "BLOCKED_PER_PRODUCT_AND_MODEL_VALIDATION_REQUIRED"
+  ],
+  "completed_at": "2026-12-26T21:53:55.626928+00:00",
+  "forecast_eligible": false,
+  "mode": "capture",
+  "operational_readiness": {
+    "counts": {
+      "blocked_stages": 1,
+      "produced_stages": 6,
+      "skipped_stages": 4
+    },
+    "status": "PARTIAL"
+  },
+  "ranking_eligible": false,
+  "recommendation_eligible": false,
+  "research_only": true,
+  "schema": "fie-week6-research-preparation-cycle-v1",
+  "season": 2026,
+  "source_envelope": {
+    "observed_at": "2026-12-26T21:53:47.083958+00:00",
+    "path": "data/research/prospective/weekly-sources/2026/week_17/20261226T215328747958Z/source-envelope.json",
+    "sha256": "98cefc147a9f809e6c095de628f5bda17e4cf846444f4bab4255676312464402"
+  },
+  "stages": [
+    {
+      "name": "raw_sources",
+      "result": "/home/runner/work/Fantasy-Intelligence/Fantasy-Intelligence/data/research/prospective/weekly-sources/2026/week_17/20261226T215328747958Z/source-envelope.json",
+      "status": "PRODUCED"
+    },
+    {
+      "name": "auction_history",
+      "result": {
+        "bytes": 317,
+        "inline_omitted": true,
+        "sha256": "25bcf514b59f5bbee71f9320bae8d8b61db53dfea6fce208871cecfe5b3ffe72"
+      },
+      "status": "PRODUCED"
+    },
+    {
+      "name": "scenario_readiness",
+      "result": {
+        "bytes": 12488,
+        "inline_omitted": true,
+        "sha256": "d05666fa5b4e92676f25932d645f5389b5215d73f521295da1b1b78c8c960bc6"
+      },
+      "status": "PRODUCED"
+    },
+    {
+      "name": "scenario_inputs",
+      "reason": "FIE_PREP_SKIP_HEAVY_PRODUCTS",
+      "status": "SKIPPED_BY_POLICY"
+    },
+    {
+      "name": "football_context",
+      "reason": "FIE_PREP_SKIP_HEAVY_PRODUCTS",
+      "status": "SKIPPED_BY_POLICY"
+    },
+    {
+      "name": "league_evidence",
+      "result": {
+        "bytes": 2037397,
+        "inline_omitted": true,
+        "sha256": "7b315697817c08e689ebd185feb862bac18c4179e0afa802a4ae160f50a93a45"
+      },
+      "status": "PRODUCED"
+    },
+    {
+      "name": "specialist_choices",
+      "result": {
+        "bytes": 59,
+        "inline_omitted": true,
+        "sha256": "1dff9b32f6852fcaf4666c69fdf2c582b705bac6f69452ebe7adfc2642fe68ef"
+      },
+      "status": "PRODUCED"
+    },
+    {
+      "name": "seven_report_products",
+      "reason": "FIE_PREP_SKIP_HEAVY_PRODUCTS",
+      "status": "SKIPPED_BY_POLICY"
+    },
+    {
+      "name": "expanded_exact_history",
+      "reason": "FIE_PREP_SKIP_EXPANDED",
+      "status": "SKIPPED_BY_POLICY"
+    },
+    {
+      "name": "readiness_ledger",
+      "result": {
+        "bytes": 11112,
+        "inline_omitted": true,
+        "sha256": "c73eff137d8089dc5ca9daa370003c2164572fd08fe137e6dfcace93ac93c6cc"
+      },
+      "status": "PRODUCED"
+    },
+    {
+      "name": "read_only_view",
+      "reason": "ValueError:RESEARCH_VIEW_HORIZON",
+      "status": "BLOCKED"
+    }
+  ],
+  "started_at": "2026-12-26T21:53:28.636658+00:00",
+  "storage_policy": {
+    "skip_expanded": true,
+    "skip_heavy_products": true
+  },
+  "transaction_eligible": false,
+  "week": 17
+}
